@@ -1,0 +1,52 @@
+# Coding Standards for Mood-Based Music Recommender
+
+## TypeScript
+- Use strict mode in all TypeScript configurations
+- Prefer explicit types over `any`
+- Use interfaces for object shapes, types for unions/intersections
+- Enable all strict checks: `strictNullChecks`, `strictFunctionTypes`, `noImplicitAny`
+
+## Code Style
+- Use 2 spaces for indentation
+- Use single quotes for strings
+- Use semicolons
+- Maximum line length: 100 characters
+- Use meaningful variable and function names
+- Prefer const over let, avoid var
+
+## React/Frontend
+- Use functional components with hooks
+- Extract reusable logic into custom hooks
+- Use TypeScript for all components
+- Prefer composition over inheritance
+- Use Zustand for global state management
+- Use react-hook-form with Zod for form validation
+
+## Backend
+- Use Express.js with TypeScript
+- Implement proper error handling with try-catch
+- Use middleware for cross-cutting concerns (auth, validation, error handling)
+- Return consistent JSON responses: `{ success: boolean, data?: any, error?: string }`
+- Use environment variables for all configuration
+- Implement proper logging for debugging
+
+## Security
+- Never commit environment variables
+- Validate all user inputs with Zod schemas
+- Use Supabase RLS policies for data access control
+- Sanitize user inputs before database queries
+- Use HTTPS in production
+- Implement rate limiting on API endpoints
+
+## Testing
+- Write unit tests for services
+- Write integration tests for API endpoints
+- Test error scenarios and edge cases
+- Use descriptive test names
+
+## Performance
+- Implement pagination for large datasets
+- Use lazy loading for route components
+- Cache API responses where appropriate
+- Optimize images before upload
+- Use database indexes for frequently queried fields
